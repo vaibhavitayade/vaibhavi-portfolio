@@ -1,127 +1,102 @@
-# vaibhavi-portfolio
-📊 VAIBHAVI TAYADE — DATA ANALYST / DATA SCIENTIST PORTFOLIO
-🧑‍💻 About Me
+👋 Hi, I'm Vaibhavi Tayade  
+🌟 Turning Data into Insights | Aspiring Data Analyst / Data Scientist  
 
-Hi! I’m Vaibhavi Tayade, an entry-level Data Analyst / Data Scientist with hands-on experience in Python, SQL, Power BI, and Machine Learning.
+🧠 About Me  
+I'm a passionate Data Analyst / Data Science enthusiast who enjoys working with data to uncover insights and solve real-world problems.  
+I have hands-on experience in **Python, SQL, Power BI, Machine Learning, and Exploratory Data Analysis (EDA)** through projects and internship work.  
 
-I enjoy turning raw data into meaningful insights through data cleaning, exploratory analysis, visualization, and predictive modeling. I’ve worked on real-world datasets through projects and a Generative AI internship, building dashboards and ML-powered applications that solve business problems.
+I enjoy building **data-driven dashboards, analytical models, and ML-powered applications** and aim to grow as an industry-ready Data Professional.
 
-📍 Actively seeking Data Analyst / Junior Data Scientist roles
+---
 
-🛠️ Skills
+⚙️ Technical Skills  
 
-Programming & Analysis
+💻 Programming & Databases  
+- Python  
+- SQL  
+- MySQL  
 
-Python (Pandas, NumPy, Matplotlib)
+📊 Data Analysis & Visualization  
+- Pandas, NumPy, Matplotlib  
+- Power BI  
+- MS Excel (Pivot Tables, VLOOKUP, Charts)  
 
-SQL
+🤖 Machine Learning  
+- Classification & Regression  
+- Feature Engineering  
+- Model Training & Evaluation  
+- scikit-learn  
 
-Exploratory Data Analysis (EDA)
+🧠 Generative AI  
+- GenAI Concepts  
+- AI-driven Data Processing  
+- Model Evaluation & Automation  
 
-Statistical Analysis
+🔍 EDA & Data Preprocessing  
+- Data Cleaning  
+- Handling Missing Values  
+- Statistical Analysis  
 
-Visualization & BI
+🛠 Tools & Platforms  
+- Jupyter Notebook  
+- Git & GitHub  
+- VS Code  
+- Flask (Basic Web Deployment)
 
-Power BI
+---
 
-MS Excel (Pivot Tables, VLOOKUP, Charts)
+🚀 Featured Projects  
 
-Machine Learning
+📉 Customer Churn Prediction (ML + Flask)  
+- Analyzed 5,000+ customer records to identify churn behavior  
+- Applied feature engineering and ML models achieving 80%+ accuracy  
+- Built a Flask-based web app for real-time churn prediction  
 
-Feature Engineering
+🌦 Weather Analysis Dashboard  
+- Designed an interactive Power BI dashboard to analyze seasonal trends  
+- Transformed raw climate data into meaningful insights  
+- Optimized performance for faster reporting  
 
-Model Training & Evaluation
+🔫 Weapon Data Analysis (EDA)  
+- Cleaned and analyzed 10,000+ records using Python  
+- Performed exploratory and statistical analysis to detect patterns  
+- Created visualizations for better decision-making  
 
-Scikit-learn
+---
 
-Tools & Tech
+💼 Internship Experience  
 
-MySQL
+📌 Data Science Intern – Generative AI  
+- Preprocessed and analyzed structured datasets for AI-driven applications  
+- Supported model validation and evaluation workflows  
+- Built and tested Generative AI automation solutions  
+- Collaborated with teams to improve analytical performance  
 
-Flask
+---
 
-REST APIs
+🎓 Education  
 
-Jupyter Notebook
+🎓 Bachelor of Computer Applications (BCA)  
+Degree College of Physical Education, Amravati  
+Graduation Year: 2025  
 
-Git & GitHub
+---
 
-VS Code
+📜 Certifications  
+- Python Programming  
+- Exploratory Data Analysis  
+- Data Analysis with MS Excel  
+- Deep Learning  
 
-💼 Internship Experience
-Data Science Intern – Generative AI
+---
 
-Nov 2024 – Jan 2025
+📫 Connect With Me  
 
-Preprocessed and analyzed structured datasets for AI-driven applications
+🌐 GitHub: https://github.com/vaibhavitayade  
+💼 LinkedIn: https://www.linkedin.com/in/vaibhavi-tayade  
+📧 Email: vaibhavitayade72@gmail.com  
 
-Supported model evaluation and validation processes
+---
 
-Built and tested Generative AI workflows for automation tasks
-
-Collaborated with team members to improve analytical accuracy and performance
-
-📌 Projects
-🔹 Customer Churn Prediction (ML + Flask)
-
-Tech: Python, Scikit-learn, Flask
-
-Cleaned and analyzed 5,000+ customer records to identify churn patterns
-
-Performed feature engineering and model tuning to achieve 80%+ accuracy
-
-Built a Flask web application for real-time churn prediction
-
-Evaluated performance using Confusion Matrix & ROC-AUC
-
-👉 GitHub: https://github.com/vaibhavitayade/customer-churn-prediction
-👉 Demo: (optional)
-
-🔹 Weather Analysis Dashboard
-
-Tech: Power BI, Excel
-
-Designed an interactive Power BI dashboard to analyze seasonal weather trends
-
-Converted raw climate data into insights for non-technical users
-
-Improved dashboard performance for faster reporting
-
-👉 Power BI Screenshots / File Link
-👉 GitHub (if applicable)
-
-🔹 Weapon Data Analysis (EDA)
-
-Tech: Python, Pandas, Matplotlib
-
-Cleaned and analyzed 10,000+ records for data consistency
-
-Conducted exploratory and statistical analysis to uncover trends
-
-Created clear visualizations to support decision-making
-
-👉 GitHub: https://github.com/vaibhavitayade/weapon-data-analysis
-
-🎓 Education
-
-Bachelor of Computer Applications (BCA)
-Degree College of Physical Education, Amravati
-Graduation Year: 2025
-
-📜 Certifications
-
-Python Programming
-
-Exploratory Data Analysis
-
-Data Analysis with MS Excel
-
-Deep Learning
-
-🌐 Contact
-
-📧 Email: vaibhavitayade72@gmail.com
-
-🔗 LinkedIn: https://www.linkedin.com/in/vaibhavi-tayade
-
-💻 GitHub: https://github.com/vaibhavitayade
+💡 Fun Fact  
+“Learning from data. Building with curiosity. Growing every day.” 🚀
